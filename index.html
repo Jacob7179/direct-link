@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>Redirecting you to your destination...</p>
+
+    <script>
+        // Get the keyword from the URL (?direct=keyword)
+        const params = new URLSearchParams(window.location.search);
+        const keyword = params.get('direct');
+
+        let destination = "";
+
+        // Logic to match the keyword to a URL
+        if (keyword === "yt-music-player-web") {
+            destination = "https://jacob7179.github.io/YouTube-Music-Player-Web/";
+        } 
+        else {
+            destination = "https://github.com/Jacob7179";
+        }
+
+        // Execute the redirect if a match was found
+        if (destination !== "") {
+            window.location.replace(destination);
+        }
+    </script>
+</body>
+</html>
